@@ -12,4 +12,8 @@ export LEAN_PATH="$runtime/compat:$deps:$install/lean/lib/lean"
 export LEAN_NUM_THREADS=2
 cd "$root"
 "$lean" -j2 Proofs/XuOriginal/XuDualResidual.lean
-"$lean" -j2 Proofs/XuSimpleZeros.lean
+artifacts=$(mktemp -d)
+trap 'rm -rf -- "$artifacts"' EXIT
+mkdir -p "$artifacts/Proofs"
+"$lean" -j2 -o "$artifacts/Proofs/XuSimpleZeros.olean" Proofs/XuSimpleZeros.lean
+LEAN_PATH="$artifacts:$LEAN_PATH" "$lean" -j2 Proofs/DevineSimpleZeros.lean
