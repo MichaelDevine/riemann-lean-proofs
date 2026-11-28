@@ -2,15 +2,17 @@
 
 Lean proofs about zeros of the Riemann zeta function, shared by Michael Devine.
 
-| File | Theorem | Hypothesis |
-| --- | --- | --- |
-| [XuSimpleZeros.lean](Proofs/XuSimpleZeros.lean) | Yuanda Xu's Theorem 1. For every positive ε and every sufficiently large T, the proportion of simple zeros up to height T is at least 0.7127406684 − ε. | Riemann hypothesis |
+## Xu's Theorem 1 and our follow-on work
 
-The denominator counts all nontrivial zeros with positive ordinate up to T, with multiplicity. The numerator counts simple zeros in the same interval. The paper and the challenge specify the target independently. [Yuanda Xu, Theorem 1](https://arxiv.org/abs/2611.34546) · [Challenge statement](https://www.riemannzeta.fun/challenges/simple-zeros/xu)
+Yuanda Xu proved under the Riemann hypothesis that the asymptotic lower proportion of simple zeros is at least **71.27406684%**. The denominator counts all nontrivial zeros of positive ordinate up to height T with multiplicity. Xu's proof combines a local multiplicity inequality, mixed moments and an exact fourth-moment certificate. A Lean formalization following his argument is in progress. [Xu's paper, Sections 3, 5, 6 and Appendix A](https://arxiv.org/html/2611.34546v1) · [Challenge statement](https://www.riemannzeta.fun/challenges/simple-zeros/xu)
 
-**Draft verification status.** Lean 4.35.0 accepted the exact declaration `xu_simple_zeros` against our compiled distinct-zero proof. It reported `propext`, `Classical.choice` and `Quot.sound`. Verification of the standalone file in this revision is in progress.
+### Alternative derivation currently in this repository
 
-Our proof derives Xu's statement from our eight-detector distinct-zero estimate under RH. If S zeros are simple, D zero locations are distinct, and N counts multiplicity, then N ≥ S + 2(D − S). Applying this inequality up to height T yields Xu's stated bound. The Lean file credits the upstream mathematics and formalizations. The proof was developed with Astra 6.2, Claude Opus 5.5, Claude Fable 5.2, and Gemini Neon and Carbon.
+[XuSimpleZeros.lean](Proofs/XuSimpleZeros.lean) proves the published numerical threshold by Michael Devine's distinct-zero argument. If D counts distinct zero locations, S counts simple zeros and N counts zeros with multiplicity, then S ≥ 2D − N. Our eight-detector estimate for D gives the result. The declaration in this file states Xu's threshold. The proof credits the upstream mathematics and formalizations.
+
+**Verification.** Lean 4.35.0 accepted the declaration `xu_simple_zeros` against the compiled distinct-zero proof with axioms `propext`, `Classical.choice` and `Quot.sound`. The standalone replay of this exact file was launched separately.
+
+This formalization was developed with Astra 6.2, Claude Opus 5.5, Claude Fable 5.2, and Gemini Neon and Carbon.
 
 ## Reproduce the check
 
