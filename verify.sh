@@ -11,4 +11,5 @@ deps=$(find "$runtime/deps" -mindepth 1 -maxdepth 1 -type d | LC_ALL=C sort | pa
 export LEAN_PATH="$runtime/compat:$deps:$install/lean/lib/lean"
 export LEAN_NUM_THREADS=2
 cd "$root"
+"$lean" -j2 Proofs/XuOriginal/XuDualResidual.lean
 "$lean" -j2 Proofs/XuSimpleZeros.lean
