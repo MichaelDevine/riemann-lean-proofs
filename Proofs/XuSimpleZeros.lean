@@ -38,7 +38,7 @@ critical-line zeros of the Riemann zeta function in both dyadic (T, 2T] and cumu
 (0, T] windows under RH alone.
 
 Method. Yuanda Xu's counting framework for simple and distinct zeros (arXiv:2611.34546v1,
-Lemmas 2.1, 2.3, 2.5, 3.1 and 4.2, Propositions 6.2 and 6.4), with every moment input
+Lemmas 2.1, 2.3, 2.5, 3.1 and 4.3, Propositions 6.1 and 6.3), with every moment input
 proved here under RH. One eight-detector semidefinite certificate (mollified-derivative
 detectors at four lengths; reflected and forward detector-weight moments; exact rational
 certificate checks in the Lean kernel) bounds the weighted simple-zero proportion together
