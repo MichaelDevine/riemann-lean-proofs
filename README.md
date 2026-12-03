@@ -17,6 +17,12 @@ Under RH the following lower limiting proportions hold in both height windows (0
 
 Each directory has its own `verify.sh`. The distinct proof uses 842 modules from the direct simple proof by relative path. [December paper](https://doi.org/10.5281/zenodo.24769703) · [Multiplicity paper and analytic supplement](https://doi.org/10.5281/zenodo.24639202)
 
+## Adding a proof
+
+Give each newly achieved bound or other result a separate directory under `Proofs/`. For a lower bound, use the quantity and its published proportion, for example `SimpleZeros0.7150076642864270/`. Preserve enough digits to distinguish successive results. For a theorem with no numerical bound, use a descriptive theorem name. Keep each earlier result at its published path.
+
+Each directory contains the statement, hypotheses, attribution, replay instructions and its own `verify.sh`. Keep shared Lean modules in the directory of the proof that introduced them and resolve them by relative path. The README identifies any previously compiled proof needed for a short corollary and distinguishes a complete Lean theorem from a written argument with formalized components.
+
 ## Xu's Theorem 1 and our follow-on work
 
 Yuanda Xu proved under the Riemann hypothesis that the asymptotic lower proportion of simple zeros is at least **71.27406684%**. The denominator counts all nontrivial zeros of positive ordinate up to height T with multiplicity. Xu's proof combines a local multiplicity inequality, mixed moments and an exact fourth-moment certificate. Two lemmas from his argument are available below. [Xu's paper, Sections 3, 5, 6 and Appendix A](https://arxiv.org/html/2611.34546v1) · [Challenge statement](https://www.riemannzeta.fun/challenges/simple-zeros/xu)
