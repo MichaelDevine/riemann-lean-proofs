@@ -1,0 +1,3 @@
+Michael Devine | mike@circumjovial.com | https://circumjovial.com
+
+'DevineSimpleFromDistinct.simpleWindows7150082488' depends on axioms: [propext, Classical.choice, Quot.sound]

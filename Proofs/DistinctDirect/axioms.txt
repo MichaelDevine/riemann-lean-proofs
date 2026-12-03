@@ -1,0 +1,6 @@
+Michael Devine | mike@circumjovial.com | https://circumjovial.com
+
+'FrontierDistinctFinal5.distinctWindows5_6d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierDistinctFinal5.distinctWindows5_10d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierDistinctFinal5.distinctWindows5_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierDistinctFinal5.distinctWindows5_V0_exact' depends on axioms: [propext, Classical.choice, Quot.sound]

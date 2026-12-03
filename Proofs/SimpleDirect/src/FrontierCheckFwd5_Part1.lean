@@ -1,0 +1,25 @@
+/- Michael Devine, mike@circumjovial.com, https://circumjovial.com
+   Upper-triangular row-slice partition check `[60, 125)` across `supPlan0..3` and `outPlan`. -/
+import FrontierFwd5Plans
+import FrontierPriceFwd5
+namespace FrontierCheckFwd5_Part1
+open FrontierFwd5Plans FrontierPriceFwd5
+
+noncomputable section
+set_option maxRecDepth 100000
+set_option maxHeartbeats 0
+
+private theorem slice1_bool :
+    runPartSlice nSup0 nSup1 nSup2 nSup3 nOutCls 60 65
+      supPlan0 supPlan1 supPlan2 supPlan3 outPlan = true := by decide +kernel
+
+theorem part1_ok :
+    ∀ i, 60 ≤ i → i < 125 →
+      RowPartOK nSup0 nSup1 nSup2 nSup3 nOutCls supPlan0 supPlan1 supPlan2 supPlan3 outPlan i := by
+  intro i hlo hhi
+  have h := runPartSlice_ok (by omega : 60 + 65 ≤ 580) slice1_bool (i - 60) (by omega)
+  rwa [show 60 + (i - 60) = i by omega] at h
+
+#print axioms part1_ok
+end
+end FrontierCheckFwd5_Part1

@@ -1,3 +1,4 @@
+-- Michael Devine | mike@circumjovial.com | https://circumjovial.com
 import Mathlib.Algebra.Order.BigOperators.Group.Finset
 import Mathlib.Basic.Real.Basic
 import Mathlib.Tactic.Linarith

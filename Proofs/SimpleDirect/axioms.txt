@@ -1,0 +1,22 @@
+Michael Devine | mike@circumjovial.com | https://circumjovial.com
+
+FrontierSimpleFinal5.simpleWindows5_12d : RiemannHypothesis →
+  (MarkedSimpleWindows.WindowFloor (715007664286 / 1000000000000) id fun T => 2 * T) ∧
+    MarkedSimpleWindows.WindowFloor (715007664286 / 1000000000000) (fun x => 0) id
+FrontierSimpleFinal5.simpleWindows5_16d : RiemannHypothesis →
+  (MarkedSimpleWindows.WindowFloor (7150076642864270 / 10000000000000000) id fun T => 2 * T) ∧
+    MarkedSimpleWindows.WindowFloor (7150076642864270 / 10000000000000000) (fun x => 0) id
+FrontierSimpleFinal5.simpleWindows5_exact : RiemannHypothesis →
+  (MarkedSimpleWindows.WindowFloor (↑Frontier580Finite5.releasedPrice5) id fun T => 2 * T) ∧
+    MarkedSimpleWindows.WindowFloor (↑Frontier580Finite5.releasedPrice5) (fun x => 0) id
+FrontierSimpleFinal5.simpleWindows5_V0_12d : RiemannHypothesis →
+  (MarkedSimpleWindows.WindowFloor (715007664131 / 1000000000000) id fun T => 2 * T) ∧
+    MarkedSimpleWindows.WindowFloor (715007664131 / 1000000000000) (fun x => 0) id
+FrontierSimpleFinal5.simpleWindows5_V0_exact : RiemannHypothesis →
+  (MarkedSimpleWindows.WindowFloor (↑Frontier580Finite5.releasedPrice5_noShort) id fun T => 2 * T) ∧
+    MarkedSimpleWindows.WindowFloor (↑Frontier580Finite5.releasedPrice5_noShort) (fun x => 0) id
+'FrontierSimpleFinal5.simpleWindows5_12d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSimpleFinal5.simpleWindows5_16d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSimpleFinal5.simpleWindows5_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSimpleFinal5.simpleWindows5_V0_12d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FrontierSimpleFinal5.simpleWindows5_V0_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
